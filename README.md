@@ -7,6 +7,7 @@
 - `list.json` … 音声の切り分け位置
 - `normal.mp3` / `slow.mp3` … 音声(ふつう・ゆっくり)
 - `shiritori.json` / `shiritori.mp3` … しりとりの音声
+- `sumo.json` … おすもうの絵（土俵・動物）
 
 すべてのファイルを同じ場所に置いてください。`index.html` を直接開くと音声が読み込めないので、GitHub PagesなどのWebサーバーで開きます。
 
